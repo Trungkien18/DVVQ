@@ -1,0 +1,142 @@
+{
+  "family_ly": {
+	"id": "family_ly",
+	"name": "Gia tộc Lý",
+	"surname": "Lý",
+	"type": "royal",
+	"culture_group": "dai_viet",
+	"head_id": "char_ly_minh_duc",
+	"members": ["char_ly_minh_duc", "char_emperor_ly"],
+	"prestige": 300,
+	"power": 120,
+	"status": "active",
+	"emblem": {
+	  "mode": "custom",
+	  "shape": "circle_jade",
+	  "primary_color": "red",
+	  "secondary_color": "gold",
+	  "symbol": "dragon",
+	  "border": "royal_gold"
+	}
+  },
+  "family_tran": {
+	"id": "family_tran",
+	"name": "Gia tộc Trần",
+	"surname": "Trần",
+	"type": "noble",
+	"culture_group": "dai_viet",
+	"head_id": "char_tran_quang_hung",
+	"members": ["char_tran_quang_hung"],
+	"prestige": 180,
+	"power": 80,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "bronze_medallion",
+	  "primary_color": "blue",
+	  "secondary_color": "silver",
+	  "symbol": "crane",
+	  "border": "cloud"
+	}
+  },
+  "family_ho": {
+	"id": "family_ho",
+	"name": "Gia tộc Hồ",
+	"surname": "Hồ",
+	"type": "local",
+	"culture_group": "dai_viet",
+	"head_id": "char_ho_van_nghia",
+	"members": ["char_ho_van_nghia"],
+	"prestige": 90,
+	"power": 50,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "wooden_token",
+	  "primary_color": "green",
+	  "secondary_color": "bronze",
+	  "symbol": "mountain",
+	  "border": "simple"
+	}
+  },
+  "family_po": {
+	"id": "family_po",
+	"name": "Gia tộc Po",
+	"surname": "Po",
+	"type": "royal",
+	"culture_group": "cham",
+	"head_id": "char_champa_king_001",
+	"members": ["char_champa_king_001"],
+	"prestige": 220,
+	"power": 100,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "gold_seal",
+	  "primary_color": "orange",
+	  "secondary_color": "blue",
+	  "symbol": "wave",
+	  "border": "lotus"
+	}
+  },
+  "family_jaya": {
+	"id": "family_jaya",
+	"name": "Gia tộc Jaya",
+	"surname": "Jaya",
+	"type": "royal",
+	"culture_group": "khmer",
+	"head_id": "char_khmer_king_001",
+	"members": ["char_khmer_king_001"],
+	"prestige": 260,
+	"power": 130,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "temple_seal",
+	  "primary_color": "purple",
+	  "secondary_color": "gold",
+	  "symbol": "naga",
+	  "border": "stone"
+	}
+  },
+  "family_kham": {
+	"id": "family_kham",
+	"name": "Gia tộc Khăm",
+	"surname": "Khăm",
+	"type": "local",
+	"culture_group": "lao_muang",
+	"head_id": "char_lao_chief_001",
+	"members": ["char_lao_chief_001"],
+	"prestige": 100,
+	"power": 60,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "jade_circle",
+	  "primary_color": "green",
+	  "secondary_color": "gold",
+	  "symbol": "elephant",
+	  "border": "river"
+	}
+  },
+  "family_nong": {
+	"id": "family_nong",
+	"name": "Gia tộc Nông",
+	"surname": "Nông",
+	"type": "local",
+	"culture_group": "mountain_frontier",
+	"head_id": "char_mountain_chief_001",
+	"members": ["char_mountain_chief_001"],
+	"prestige": 80,
+	"power": 70,
+	"status": "active",
+	"emblem": {
+	  "mode": "random",
+	  "shape": "bronze_token",
+	  "primary_color": "brown",
+	  "secondary_color": "red",
+	  "symbol": "tiger",
+	  "border": "mountain"
+	}
+  }
+}

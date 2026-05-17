@@ -1,0 +1,15 @@
+{
+  "id": "khmer",
+  "name": "Khmer",
+  "display_name": "Chân Lạp",
+  "culture_group": "khmer",
+  "government_type": "kingdom",
+  "capital_province": "angkor",
+  "color": "#8B3FA8",
+  "flag_asset": "flag_khmer_001",
+  "ai_profile": "temple_empire",
+  "playable": false,
+  "enabled_in_mvp": true,
+  "ruler_id": "char_khmer_king_001",
+  "unique_modifiers": ["construction_bonus", "temple_prestige_bonus"]
+}

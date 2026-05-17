@@ -1,0 +1,17 @@
+{
+  "id": "mvp_1200_five_powers",
+  "name": "MVP 1200 - Đại Việt, Champa, Khmer, Mường Lào, Tù trưởng miền núi",
+  "start_year": 1200,
+  "start_month": 1,
+  "active_country_ids": [
+	"dai_viet",
+	"champa",
+	"khmer",
+	"lao_muang",
+    "mountain_chiefs"
+  ],
+  "player_start": {
+	"character_id": "char_ly_minh_duc",
+	"country_id": "dai_viet"
+  }
+}

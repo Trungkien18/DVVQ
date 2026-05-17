@@ -1,0 +1,15 @@
+{
+  "id": "dai_viet",
+  "name": "Đại Việt",
+  "display_name": "Đại Việt",
+  "culture_group": "dai_viet",
+  "government_type": "empire",
+  "capital_province": "thang_long",
+  "color": "#C4312B",
+  "flag_asset": "flag_dai_viet_001",
+  "ai_profile": "imperial_balanced",
+  "playable": true,
+  "enabled_in_mvp": true,
+  "ruler_id": "char_emperor_ly",
+  "unique_modifiers": ["imperial_legitimacy_bonus"]
+}

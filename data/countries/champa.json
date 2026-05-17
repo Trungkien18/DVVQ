@@ -1,0 +1,15 @@
+{
+  "id": "champa",
+  "name": "Champa",
+  "display_name": "Chiêm Thành",
+  "culture_group": "cham",
+  "government_type": "kingdom",
+  "capital_province": "vijaya",
+  "color": "#C9692C",
+  "flag_asset": "flag_champa_001",
+  "ai_profile": "maritime_trade",
+  "playable": false,
+  "enabled_in_mvp": true,
+  "ruler_id": "char_champa_king_001",
+  "unique_modifiers": ["coastal_trade_bonus", "navy_bonus"]
+}

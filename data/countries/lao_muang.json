@@ -1,0 +1,15 @@
+{
+  "id": "lao_muang",
+  "name": "Mường Lào",
+  "display_name": "Mường Lào",
+  "culture_group": "lao_muang",
+  "government_type": "muang_confederation",
+  "capital_province": "muang_sua",
+  "color": "#3E8F5A",
+  "flag_asset": "flag_lao_muang_001",
+  "ai_profile": "mountain_river_defense",
+  "playable": false,
+  "enabled_in_mvp": true,
+  "ruler_id": "char_lao_chief_001",
+  "unique_modifiers": ["mountain_defense_bonus", "river_trade_bonus"]
+}

@@ -1,0 +1,67 @@
+{
+  "heads": {
+	"face_male_001": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_003": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_004": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_006": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_008": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_009": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	},
+	"face_male_010": {
+	  "child": "",
+	  "adult": "",
+	  "elder": ""
+	}
+  },
+  "clothing": {
+	"clothing_emperor_001": "",
+	"clothing_title_vuong_001": "",
+	"clothing_title_cong_001": "",
+	"clothing_title_hau_001": "",
+	"clothing_champa_royal_001": "",
+	"clothing_khmer_royal_001": "",
+	"clothing_lao_chief_001": "",
+	"clothing_mountain_chief_001": "",
+	"clothing_commoner_male_001": ""
+  },
+  "headwear": {
+	"headwear_emperor_001": "",
+	"headwear_vuong_001": "",
+	"headwear_cong_001": "",
+	"headwear_hau_001": "",
+	"headwear_champa_royal_001": "",
+	"headwear_khmer_royal_001": "",
+	"headwear_lao_chief_001": "",
+	"headwear_mountain_chief_001": ""
+  },
+  "frames": {
+	"frame_emperor_001": "",
+	"frame_royal_001": "",
+	"frame_noble_001": "",
+	"frame_local_001": "",
+	"frame_commoner_001": ""
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "rice_field": {
+	"id": "rice_field",
+	"name": "Ruộng lúa",
+	"cost": {
+	  "gold": 50,
+	  "wood": 20
+	},
+	"build_time_months": 3,
+	"effects": {
+	  "food_flat": 80,
+	  "population_growth_bonus": 0.01
+	}
+  },
+  "market": {
+	"id": "market",
+	"name": "Chợ",
+	"cost": {
+	  "gold": 80,
+	  "wood": 30
+	},
+	"build_time_months": 4,
+	"effects": {
+	  "gold_flat": 50,
+	  "tax_efficiency_bonus": 0.05
+	}
+  },
+  "administrative_office": {
+	"id": "administrative_office",
+	"name": "Nha môn",
+	"cost": {
+	  "gold": 100,
+	  "wood": 40
+	},
+	"build_time_months": 5,
+	"effects": {
+	  "control_bonus": 5,
+	  "tax_efficiency_bonus": 0.08
+	}
+  },
+  "residential_area": {
+	"id": "residential_area",
+	"name": "Khu dân cư",
+	"cost": {
+	  "gold": 70,
+	  "wood": 50
+	},
+	"build_time_months": 4,
+	"effects": {
+	  "population_growth_bonus": 0.02
+	}
+  },
+  "barracks": {
+	"id": "barracks",
+	"name": "Doanh trại",
+	"cost": {
+	  "gold": 100,
+	  "wood": 40,
+	  "iron": 20
+	},
+	"build_time_months": 5,
+	"effects": {
+	  "levy_bonus": 300
+	}
+  },
+  "fortress": {
+	"id": "fortress",
+	"name": "Thành lũy",
+	"cost": {
+	  "gold": 150,
+	  "wood": 80,
+	  "iron": 40
+	},
+	"build_time_months": 8,
+	"effects": {
+	  "defense_bonus": 15
+	}
+  },
+  "temple": {
+	"id": "temple",
+	"name": "Chùa",
+	"cost": {
+	  "gold": 120,
+	  "wood": 60
+	},
+	"build_time_months": 6,
+	"effects": {
+	  "stability_bonus": 5,
+	  "prestige_flat": 5
+	}
+  },
+  "royal_road": {
+	"id": "royal_road",
+	"name": "Đường quan",
+	"cost": {
+	  "gold": 90,
+	  "wood": 50
+	},
+	"build_time_months": 5,
+	"effects": {
+	  "movement_bonus": 10,
+	  "trade_bonus": 0.05
+	}
+  }
+}

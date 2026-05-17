@@ -1,0 +1,250 @@
+{
+  "char_ly_minh_duc": {
+	"id": "char_ly_minh_duc",
+	"family_id": "family_ly",
+	"middle_name": "Minh",
+	"given_name": "Đức",
+	"age": 22,
+	"gender": "male",
+	"culture_group": "dai_viet",
+	"title_rank": "Vương",
+	"title_style": "Bình Nam",
+	"full_title": "Bình Nam Vương",
+	"stats": {
+	  "administration": 7,
+	  "military": 6,
+	  "diplomacy": 5,
+	  "intrigue": 4,
+	  "learning": 6,
+	  "health": 8
+	},
+	"prestige": 120,
+	"legitimacy": 75,
+	"power": 80,
+	"traits": ["royal_blood", "ambitious", "brave"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_003",
+	  "clothing_asset": "clothing_title_vuong_001",
+	  "headwear_asset": "headwear_vuong_001",
+	  "frame_asset": "frame_royal_001"
+	}
+  },
+  "char_emperor_ly": {
+	"id": "char_emperor_ly",
+	"family_id": "family_ly",
+	"middle_name": "Quang",
+	"given_name": "Thái",
+	"age": 48,
+	"gender": "male",
+	"culture_group": "dai_viet",
+	"title_rank": "Hoàng đế",
+	"title_style": "",
+	"full_title": "Hoàng đế Đại Việt",
+	"stats": {
+	  "administration": 6,
+	  "military": 5,
+	  "diplomacy": 7,
+	  "intrigue": 5,
+	  "learning": 7,
+	  "health": 6
+	},
+	"prestige": 250,
+	"legitimacy": 90,
+	"power": 140,
+	"traits": ["royal_blood", "diligent"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_001",
+	  "clothing_asset": "clothing_emperor_001",
+	  "headwear_asset": "headwear_emperor_001",
+	  "frame_asset": "frame_emperor_001"
+	}
+  },
+  "char_tran_quang_hung": {
+	"id": "char_tran_quang_hung",
+	"family_id": "family_tran",
+	"middle_name": "Quang",
+	"given_name": "Hưng",
+	"age": 35,
+	"gender": "male",
+	"culture_group": "dai_viet",
+	"title_rank": "Công",
+	"title_style": "Trấn Bắc",
+	"full_title": "Trấn Bắc Công",
+	"stats": {
+	  "administration": 5,
+	  "military": 8,
+	  "diplomacy": 4,
+	  "intrigue": 5,
+	  "learning": 4,
+	  "health": 8
+	},
+	"prestige": 100,
+	"legitimacy": 50,
+	"power": 75,
+	"traits": ["brave", "military_mind"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_004",
+	  "clothing_asset": "clothing_title_cong_001",
+	  "headwear_asset": "headwear_cong_001",
+	  "frame_asset": "frame_noble_001"
+	}
+  },
+  "char_ho_van_nghia": {
+	"id": "char_ho_van_nghia",
+	"family_id": "family_ho",
+	"middle_name": "Văn",
+	"given_name": "Nghĩa",
+	"age": 41,
+	"gender": "male",
+	"culture_group": "dai_viet",
+	"title_rank": "Hầu",
+	"title_style": "An Hải",
+	"full_title": "An Hải Hầu",
+	"stats": {
+	  "administration": 6,
+	  "military": 5,
+	  "diplomacy": 5,
+	  "intrigue": 6,
+	  "learning": 5,
+	  "health": 7
+	},
+	"prestige": 70,
+	"legitimacy": 40,
+	"power": 55,
+	"traits": ["pragmatic"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_006",
+	  "clothing_asset": "clothing_title_hau_001",
+	  "headwear_asset": "headwear_hau_001",
+	  "frame_asset": "frame_noble_001"
+	}
+  },
+  "char_champa_king_001": {
+	"id": "char_champa_king_001",
+	"family_id": "family_po",
+	"middle_name": "Sri",
+	"given_name": "Indra",
+	"age": 39,
+	"gender": "male",
+	"culture_group": "cham",
+	"title_rank": "Vua",
+	"title_style": "",
+	"full_title": "Vua Chiêm Thành",
+	"stats": {
+	  "administration": 5,
+	  "military": 6,
+	  "diplomacy": 7,
+	  "intrigue": 5,
+	  "learning": 5,
+	  "health": 7
+	},
+	"prestige": 160,
+	"legitimacy": 80,
+	"power": 100,
+	"traits": ["maritime", "diplomatic"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_010",
+	  "clothing_asset": "clothing_champa_royal_001",
+	  "headwear_asset": "headwear_champa_royal_001",
+	  "frame_asset": "frame_royal_001"
+	}
+  },
+  "char_khmer_king_001": {
+	"id": "char_khmer_king_001",
+	"family_id": "family_jaya",
+	"middle_name": "Jaya",
+	"given_name": "Varman",
+	"age": 44,
+	"gender": "male",
+	"culture_group": "khmer",
+	"title_rank": "Vua",
+	"title_style": "",
+	"full_title": "Vua Chân Lạp",
+	"stats": {
+	  "administration": 7,
+	  "military": 7,
+	  "diplomacy": 5,
+	  "intrigue": 4,
+	  "learning": 6,
+	  "health": 7
+	},
+	"prestige": 190,
+	"legitimacy": 85,
+	"power": 125,
+	"traits": ["builder", "temple_patron"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_008",
+	  "clothing_asset": "clothing_khmer_royal_001",
+	  "headwear_asset": "headwear_khmer_royal_001",
+	  "frame_asset": "frame_royal_001"
+	}
+  },
+  "char_lao_chief_001": {
+	"id": "char_lao_chief_001",
+	"family_id": "family_kham",
+	"middle_name": "Khăm",
+	"given_name": "Xay",
+	"age": 37,
+	"gender": "male",
+	"culture_group": "lao_muang",
+	"title_rank": "Thủ lĩnh mường",
+	"title_style": "",
+	"full_title": "Thủ lĩnh Mường Lào",
+	"stats": {
+	  "administration": 5,
+	  "military": 6,
+	  "diplomacy": 6,
+	  "intrigue": 5,
+	  "learning": 4,
+	  "health": 8
+	},
+	"prestige": 90,
+	"legitimacy": 65,
+	"power": 70,
+	"traits": ["mountain_river_leader"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_009",
+	  "clothing_asset": "clothing_lao_chief_001",
+	  "headwear_asset": "headwear_lao_chief_001",
+	  "frame_asset": "frame_local_001"
+	}
+  },
+  "char_mountain_chief_001": {
+	"id": "char_mountain_chief_001",
+	"family_id": "family_nong",
+	"middle_name": "Văn",
+	"given_name": "Sơn",
+	"age": 46,
+	"gender": "male",
+	"culture_group": "mountain_frontier",
+	"title_rank": "Tù trưởng",
+	"title_style": "",
+	"full_title": "Tù trưởng miền núi",
+	"stats": {
+	  "administration": 4,
+	  "military": 8,
+	  "diplomacy": 4,
+	  "intrigue": 7,
+	  "learning": 3,
+	  "health": 8
+	},
+	"prestige": 85,
+	"legitimacy": 55,
+	"power": 75,
+	"traits": ["ambusher", "frontier_chief"],
+	"dead": false,
+	"portrait": {
+	  "head_identity_id": "face_male_009",
+	  "clothing_asset": "clothing_mountain_chief_001",
+	  "headwear_asset": "headwear_mountain_chief_001",
+	  "frame_asset": "frame_local_001"
+	}
+  }
+}

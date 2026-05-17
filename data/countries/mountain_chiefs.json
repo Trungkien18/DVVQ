@@ -1,0 +1,15 @@
+{
+  "id": "mountain_chiefs",
+  "name": "Tù trưởng miền núi",
+  "display_name": "Tù trưởng miền núi",
+  "culture_group": "mountain_frontier",
+  "government_type": "chiefdom",
+  "capital_province": "cao_bang",
+  "color": "#4B5A2A",
+  "flag_asset": "flag_mountain_chief_001",
+  "ai_profile": "defensive_raider",
+  "playable": false,
+  "enabled_in_mvp": true,
+  "ruler_id": "char_mountain_chief_001",
+  "unique_modifiers": ["ambush_bonus", "low_control_resistance"]
+}

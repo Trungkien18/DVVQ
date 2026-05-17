@@ -1,0 +1,27 @@
+{
+  "flag_dai_viet_001": {
+	"id": "flag_dai_viet_001",
+	"name": "Quốc kỳ Đại Việt",
+	"file": ""
+  },
+  "flag_champa_001": {
+	"id": "flag_champa_001",
+	"name": "Quốc kỳ Chiêm Thành",
+	"file": ""
+  },
+  "flag_khmer_001": {
+	"id": "flag_khmer_001",
+	"name": "Quốc kỳ Chân Lạp",
+	"file": ""
+  },
+  "flag_lao_muang_001": {
+	"id": "flag_lao_muang_001",
+	"name": "Cờ Mường Lào",
+	"file": ""
+  },
+  "flag_mountain_chief_001": {
+	"id": "flag_mountain_chief_001",
+	"name": "Cờ tù trưởng miền núi",
+	"file": ""
+  }
+}

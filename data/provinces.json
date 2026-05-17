@@ -1,0 +1,173 @@
+{
+  "thang_long": {
+	"id": "thang_long",
+	"name": "Thăng Long",
+	"owner_country": "dai_viet",
+	"controller_family": "family_ly",
+	"terrain": "plain",
+	"population": 80000,
+	"stability": 70,
+	"control": 85,
+	"resources": {
+	  "gold": 500,
+	  "food": 300,
+	  "wood": 150,
+	  "iron": 80,
+	  "prestige": 30
+	},
+	"buildings": ["market", "barracks"],
+	"neighbors": ["kinh_bac", "son_nam"]
+  },
+  "kinh_bac": {
+	"id": "kinh_bac",
+	"name": "Kinh Bắc",
+	"owner_country": "dai_viet",
+	"controller_family": "family_ly",
+	"terrain": "plain",
+	"population": 50000,
+	"stability": 65,
+	"control": 75,
+	"resources": {
+	  "gold": 300,
+	  "food": 220,
+	  "wood": 100,
+	  "iron": 40,
+	  "prestige": 10
+	},
+	"buildings": ["rice_field"],
+	"neighbors": ["thang_long", "son_nam", "cao_bang"]
+  },
+  "son_nam": {
+	"id": "son_nam",
+	"name": "Sơn Nam",
+	"owner_country": "dai_viet",
+	"controller_family": "family_tran",
+	"terrain": "plain",
+	"population": 45000,
+	"stability": 60,
+	"control": 70,
+	"resources": {
+	  "gold": 250,
+	  "food": 260,
+	  "wood": 90,
+	  "iron": 20,
+	  "prestige": 8
+	},
+	"buildings": ["rice_field", "market"],
+	"neighbors": ["thang_long", "kinh_bac", "nghe_an"]
+  },
+  "nghe_an": {
+	"id": "nghe_an",
+	"name": "Nghệ An",
+	"owner_country": "dai_viet",
+	"controller_family": "family_ho",
+	"terrain": "forest",
+	"population": 30000,
+	"stability": 55,
+	"control": 60,
+	"resources": {
+	  "gold": 180,
+	  "food": 180,
+	  "wood": 220,
+	  "iron": 50,
+	  "prestige": 5
+	},
+	"buildings": [],
+	"neighbors": ["son_nam", "hoa_chau", "muang_sua"]
+  },
+  "cao_bang": {
+	"id": "cao_bang",
+	"name": "Cao Bằng",
+	"owner_country": "mountain_chiefs",
+	"controller_family": "family_nong",
+	"terrain": "mountain",
+	"population": 18000,
+	"stability": 50,
+	"control": 45,
+	"resources": {
+	  "gold": 120,
+	  "food": 120,
+	  "wood": 200,
+	  "iron": 100,
+	  "prestige": 3
+	},
+	"buildings": [],
+	"neighbors": ["kinh_bac"]
+  },
+  "muang_sua": {
+	"id": "muang_sua",
+	"name": "Mường Sua",
+	"owner_country": "lao_muang",
+	"controller_family": "family_kham",
+	"terrain": "mountain",
+	"population": 22000,
+	"stability": 58,
+	"control": 55,
+	"resources": {
+	  "gold": 160,
+	  "food": 160,
+	  "wood": 230,
+	  "iron": 60,
+	  "prestige": 6
+	},
+	"buildings": ["market"],
+	"neighbors": ["nghe_an", "angkor"]
+  },
+  "vijaya": {
+	"id": "vijaya",
+	"name": "Vijaya",
+	"owner_country": "champa",
+	"controller_family": "family_po",
+	"terrain": "coastal",
+	"population": 42000,
+	"stability": 62,
+	"control": 68,
+	"resources": {
+	  "gold": 350,
+	  "food": 190,
+	  "wood": 120,
+	  "iron": 30,
+	  "prestige": 12
+	},
+	"buildings": ["market"],
+	"neighbors": ["hoa_chau"]
+  },
+  "hoa_chau": {
+	"id": "hoa_chau",
+	"name": "Hóa Châu",
+	"owner_country": "champa",
+	"controller_family": "family_po",
+	"terrain": "coastal",
+	"population": 26000,
+	"stability": 56,
+	"control": 58,
+	"resources": {
+	  "gold": 220,
+	  "food": 170,
+	  "wood": 100,
+	  "iron": 25,
+	  "prestige": 5
+	},
+	"buildings": [],
+	"neighbors": ["nghe_an", "vijaya"]
+  },
+  "angkor": {
+	"id": "angkor",
+	"name": "Angkor",
+	"owner_country": "khmer",
+	"controller_family": "family_jaya",
+	"terrain": "plain",
+	"population": 90000,
+	"stability": 68,
+	"control": 80,
+	"resources": {
+	  "gold": 550,
+	  "food": 360,
+	  "wood": 180,
+	  "iron": 70,
+	  "prestige": 25
+	},
+	"buildings": ["market", "temple"],
+	"neighbors": ["muang_sua"]
+  }
+}

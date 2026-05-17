@@ -1,0 +1,129 @@
+{
+  "royal_blood": {
+	"id": "royal_blood",
+	"name": "Huyết thống hoàng gia",
+	"description": "Nhân vật có dòng máu hoàng tộc, tăng chính danh.",
+	"effects": {
+	  "legitimacy": 20
+	}
+  },
+  "ambitious": {
+	"id": "ambitious",
+	"name": "Tham vọng",
+	"description": "Dễ tranh quyền, tăng quyền lực nhưng khó kiểm soát.",
+	"effects": {
+	  "power": 10,
+	  "loyalty": -10
+	}
+  },
+  "brave": {
+	"id": "brave",
+	"name": "Dũng cảm",
+	"description": "Tăng năng lực quân sự.",
+	"effects": {
+	  "military": 1
+	}
+  },
+  "diligent": {
+	"id": "diligent",
+	"name": "Cần mẫn",
+	"description": "Tăng quản trị và học vấn.",
+	"effects": {
+	  "administration": 1,
+	  "learning": 1
+	}
+  },
+  "military_mind": {
+	"id": "military_mind",
+	"name": "Tư duy quân sự",
+	"description": "Giỏi tổ chức quân đội.",
+	"effects": {
+	  "military": 2
+	}
+  },
+  "pragmatic": {
+	"id": "pragmatic",
+	"name": "Thực dụng",
+	"description": "Giỏi xử lý tình thế chính trị.",
+	"effects": {
+	  "intrigue": 1,
+	  "administration": 1
+	}
+  },
+  "maritime": {
+	"id": "maritime",
+	"name": "Am hiểu biển",
+	"description": "Phù hợp với quốc gia ven biển.",
+	"effects": {
+	  "diplomacy": 1
+	}
+  },
+  "diplomatic": {
+	"id": "diplomatic",
+	"name": "Ngoại giao",
+	"description": "Tăng khả năng ngoại giao.",
+	"effects": {
+	  "diplomacy": 2
+	}
+  },
+  "builder": {
+	"id": "builder",
+	"name": "Người xây dựng",
+	"description": "Giỏi phát triển công trình.",
+	"effects": {
+	  "administration": 2
+	}
+  },
+  "temple_patron": {
+	"id": "temple_patron",
+	"name": "Bảo trợ đền tháp",
+	"description": "Tăng uy tín văn hóa.",
+	"effects": {
+	  "prestige": 10
+	}
+  },
+  "mountain_river_leader": {
+	"id": "mountain_river_leader",
+	"name": "Thủ lĩnh núi sông",
+	"description": "Phù hợp với vùng Mường Lào.",
+	"effects": {
+	  "military": 1,
+	  "diplomacy": 1
+	}
+  },
+  "ambusher": {
+	"id": "ambusher",
+	"name": "Giỏi phục kích",
+	"description": "Mạnh trong địa hình rừng núi.",
+	"effects": {
+	  "military": 2,
+	  "intrigue": 1
+	}
+  },
+  "frontier_chief": {
+	"id": "frontier_chief",
+	"name": "Tù trưởng biên cương",
+	"description": "Có uy tín với các vùng miền núi.",
+	"effects": {
+	  "power": 10
+	}
+  },
+  "adopted_son": {
+	"id": "adopted_son",
+	"name": "Nghĩa tử",
+	"description": "Con nuôi nam đã được nhận vào quan hệ gia tộc. Có thể được nuôi dạy, giao nhiệm vụ và cân nhắc kế vị, nhưng chính danh thấp hơn con ruột.",
+	"effects": {
+	  "legitimacy": -5,
+	  "family_loyalty": 5
+	}
+  },
+  "adopted_daughter": {
+	"id": "adopted_daughter",
+	"name": "Nghĩa nữ",
+	"description": "Con nuôi nữ đã được nhận vào quan hệ gia tộc. Có thể tham gia quan hệ gia tộc, hôn nhân chính trị và sự kiện nội bộ.",
+	"effects": {
+	  "legitimacy": -5,
+	  "family_loyalty": 5
+	}
+  }
+}

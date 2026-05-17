@@ -1,0 +1,42 @@
+{
+  "militia": {
+	"id": "militia",
+	"name": "Dân binh",
+	"cost_gold": 1,
+	"attack": 1,
+	"defense": 1,
+	"morale": 1
+  },
+  "spear_infantry": {
+	"id": "spear_infantry",
+	"name": "Bộ binh giáo",
+	"cost_gold": 2,
+	"attack": 2,
+	"defense": 3,
+	"morale": 2
+  },
+  "sword_infantry": {
+	"id": "sword_infantry",
+	"name": "Kiếm binh",
+	"cost_gold": 3,
+	"attack": 4,
+	"defense": 2,
+	"morale": 3
+  },
+  "archer": {
+	"id": "archer",
+	"name": "Cung thủ",
+	"cost_gold": 2,
+	"attack": 3,
+	"defense": 1,
+	"morale": 2
+  },
+  "cavalry": {
+	"id": "cavalry",
+	"name": "Kỵ binh",
+	"cost_gold": 5,
+	"attack": 5,
+	"defense": 3,
+	"morale": 4
+  }
+}

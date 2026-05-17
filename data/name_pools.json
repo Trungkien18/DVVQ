@@ -1,0 +1,52 @@
+{
+  "dai_viet": {
+	"male": {
+	  "middle_names": ["Minh", "Quang", "Văn", "Trọng", "Đức", "Hữu", "Bảo", "Khánh"],
+	  "given_names": ["Đức", "Hưng", "Khang", "Nghĩa", "Bình", "Long", "Thái", "Sơn"]
+	},
+	"female": {
+	  "middle_names": ["Ngọc", "Diệu", "Thanh", "Minh", "Thục", "An", "Bảo", "Khánh"],
+	  "given_names": ["Lan", "Hoa", "Anh", "Châu", "Tâm", "Dung", "Mai", "Hạnh"]
+	}
+  },
+  "cham": {
+	"male": {
+	  "middle_names": ["Sri", "Po", "Jaya", "Indra"],
+	  "given_names": ["Varman", "Raja", "Deva", "Nagara"]
+	},
+	"female": {
+	  "middle_names": ["Po", "Sri", "Maha", "Indra"],
+	  "given_names": ["Devi", "Mala", "Sari", "Lina"]
+	}
+  },
+  "khmer": {
+	"male": {
+	  "middle_names": ["Jaya", "Indra", "Sury", "Dharma"],
+	  "given_names": ["Varman", "Deva", "Raja", "Sena"]
+	},
+	"female": {
+	  "middle_names": ["Jaya", "Indra", "Soma", "Maha"],
+	  "given_names": ["Devi", "Mala", "Rani", "Sita"]
+	}
+  },
+  "lao_muang": {
+	"male": {
+	  "middle_names": ["Khăm", "Phôn", "Sổm", "Chăn", "Bun"],
+	  "given_names": ["Lao", "Xay", "Thong", "Kham", "Phan"]
+	},
+	"female": {
+	  "middle_names": ["Nang", "Kham", "Sida", "Mali", "Dao"],
+	  "given_names": ["Phon", "Dao", "Lin", "May", "Seng"]
+	}
+  },
+  "mountain_frontier": {
+	"male": {
+	  "middle_names": ["Văn", "A", "Lò", "Nông", "Ma"],
+	  "given_names": ["Sơn", "Hổ", "Lâm", "Phong", "Thạch"]
+	},
+	"female": {
+	  "middle_names": ["Thị", "A", "Lò", "Nông", "Ma"],
+	  "given_names": ["Hoa", "Mây", "Sương", "Lan", "Núi"]
+	}
+  }
+}

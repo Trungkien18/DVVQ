@@ -1,0 +1,25 @@
+# Godot local/editor/cache files
+.godot/
+.import/
+
+# Godot export files, may contain local paths or signing info
+export.cfg
+export_presets.cfg
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Save games generated while testing
+saves/*.json
+user://
+
+# Windows / VSCode optional
+.vscode/
